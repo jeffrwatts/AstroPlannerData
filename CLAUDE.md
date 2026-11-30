@@ -15,6 +15,8 @@ GitHub repo: https://github.com/jeffrwatts/AstroPlannerData
 
 ## Notebook Editing Rules
 
+**Shared code:** `catalog_common.py` (repo root) holds what the three catalog notebooks share: `connect_simbad()`/`simbad_query()` (SIMBAD mirror fallback), `constellation_at(ra_hours, dec_deg)` (IAU lookup with astropy spelling fixes) and `common_validation_errors(df)` (missing ra/dec, duplicate objectIds). Restart the kernel after editing it.
+
 **Always re-read a notebook before editing.** Jeff edits notebooks directly in Jupyter between sessions, so the file on disk will often differ from the last known state.
 
 Jupyter drops cell IDs on save. Before using any tool that targets cells by ID, reassign IDs first:
@@ -45,11 +47,11 @@ Generates `mobile/dso.json` from OpenNGC + SIMBAD fallback + astropy constellati
 - Online lookup (OpenNGC → SIMBAD) runs only for what Cell 1 leaves out; it's skipped entirely when ra, dec and subType are all given.
 - Constellation comes from OpenNGC, or from `astropy.coordinates.get_constellation` (IAU boundaries) when Cell 1 sets the coordinates or OpenNGC has none.
 - Output fields: displayName, objectId, ra, dec, type, subType, constellation. `magnitude` and `angularSizeMajor/Minor` were dropped (inconsistent and not useful); they're optional in the app's `DsoResponse`, so the app is unaffected.
-- SIMBAD: `connect_simbad()` (same helper in `spectroscopy_catalog`) tries `SIMBAD_SERVERS` in order — Harvard → IDIA (South Africa) → CDS — and uses the first whose TAP capabilities endpoint answers a plain HTTP probe. CDS has been degraded since a 2026-11 cybersecurity incident (status: https://simbad.u-strasbg.fr/). The probe skips a hung mirror in ~20s; mirrors (IDIA especially) also drop connections intermittently, so setup and each query retry (`simbad_query()`). astroquery only accepts CDS/Harvard as `server`, so the helper appends other mirrors to `simbad.conf.servers_list`.
+- SIMBAD: `connect_simbad()` (in `catalog_common.py`) tries `SIMBAD_SERVERS` in order — Harvard → IDIA (South Africa) → CDS — and uses the first whose TAP capabilities endpoint answers a plain HTTP probe. CDS has been degraded since a 2026-11 cybersecurity incident (status: https://simbad.u-strasbg.fr/). The probe skips a hung mirror in ~20s; mirrors (IDIA especially) also drop connections intermittently, so setup and each query retry (`simbad_query()`). astroquery only accepts CDS/Harvard as `server`, so the helper appends other mirrors to `simbad.conf.servers_list`.
 - `"websiteOnly": True` in Cell 1 keeps an object out of AstroPlanner: it goes to `web/website_objects.json` instead of `dso.json`, which `image_processing_web` reads alongside `dso.json` for titles/coordinates. Used for combined framings whose members are already individual targets (`heartandsoul` = IC 1805 + IC 1848, `m81m82`). Their images stay in `images.json`, so the app still downloads them but lists no object for them. A `thumbnailCrops` entry on such an image still gives its members their thumbnails.
 - Every DSO is a photography target; objects not worth shooting are deleted from Cell 1. Spectroscopy targets are stars only (`spectroscopy_catalog`), and DSOs never go on the Variables list (transforms use Landolt fields, not clusters).
 - `lists` (and before it `recommended`) was removed from `dso.json`. The app's `DsoResponse` declares `lists` as a required field and derives `inPhotography`/`inSpectroscopy` from it (`CelestialObjectRepository.kt`), so the app must drop it (DSOs → photography only) **before** a `lists`-free `dso.json` is pushed.
-- astropy's `get_constellation` misspells Ophiuchus/Chamaeleon/Crux/Piscis Austrinus — `ASTROPY_CONSTELLATION_FIXES` (Cell 3) corrects them.
+- astropy's `get_constellation` misspells Ophiuchus/Chamaeleon/Crux/Piscis Austrinus — `ASTROPY_CONSTELLATION_FIXES`, applied by `catalog_common.constellation_at()`, corrects them.
 
 **Workflow:** Edit Cell 1 → Run all cells → Commit `mobile/dso.json`
 
@@ -76,7 +78,7 @@ Generates `mobile/vs.json` (variable stars + AAVSO standard fields) and the offl
 - Cell 1 `stars`: `displayName`, `type` (`"variable"` or `"standard_field"`), optional `objectId` override (e.g. to avoid colliding with a dso.json Messier ID) and optional `ra`/`dec` (override a resolved position, or substitute when nothing resolves — e.g. a new supernova).
 - AAVSO's own VSX API (www.aavso.org) is Cloudflare-blocked since ~2026-09. Variable lookup order: VizieR VSX mirror (CfA first, then CDS — CDS is slow) → `api.aavso.org` stars-search (live, but no period/epoch) → Cell 1 `ra`/`dec`. When VizieR is unreachable, period/epoch fall back to the previous `vs.json`.
 - Standard fields come from the hard-coded `STANDARD_FIELDS` seed table (Cell 5, copied from a 2019 Wayback snapshot of AAVSO's `api.std_fields`).
-- `variableEpochType` (MIN/MAX) is derived from VSX type prefix (`EPOCH_TYPE_BY_VARTYPE_PREFIX`) or `EPOCH_TYPE_OVERRIDES`; types in `NON_PERIODIC_VARTYPE_PREFIXES` (SN, UG) have period/epoch dropped and aren't required to have them.
+- `variableEpochType` (MIN/MAX) is derived from VSX type prefix (`EPOCH_TYPE_BY_VARTYPE_PREFIX`) or `EPOCH_TYPE_OVERRIDES`; types in `NON_PERIODIC_VARTYPE_PREFIXES` (SN, UG, NL — NL covers the VY Scl novalikes CZ Aql and ASASSN-V J2110) have period/epoch dropped and aren't required to have them.
 - Cells 8–9: DSS finder chart (NASA SkyView) + AAVSO VSP comparison stars + equipment FOV overlay for `chart_test`. Cell 9b writes the comp-star cache for every row (std fields use VSP `special="std_field"`, capped to the 30 brightest), consumed offline by `field_check.ipynb` and by the app.
 
 **Workflow:** Edit Cell 1 → Run all cells → Commit `mobile/vs.json` and `mobile/comp_stars/`
