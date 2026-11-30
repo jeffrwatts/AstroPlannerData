@@ -92,7 +92,11 @@ Folder structure → objectId/category mapping:
 - `Exports/DSO/<FolderName>/` → objectId = folder name lowercased, category `"dso"`
 - `Exports/Planet/`, `Exports/Comet/`, `Exports/Lunar/`, `Exports/Solar/` → category `"solar-system"`
 
-**`THUMBNAIL_CROPS`** (Cell 6): lets an object use a square region of a shared image as its AstroPlanner thumbnail (Pelican from the NGC 7000 frame, M81/M82 from `m81m82`, ...), emitted as `thumbnailCrops` on the source image's entry rather than as extra entries (the website gallery would show duplicates). Positions are hand-measured fractions of the image; auto-placing from RA/Dec was rejected because the exported JPGs have no WCS. AstroPlanner applies the crop as a Cloudinary transform on the thumbnail URL only.
+**`THUMBNAIL_CROPS`** (Cell 1): lets an object use a square region of a shared image as its AstroPlanner thumbnail (Pelican from the NGC 7000 frame, M81/M82 from `m81m82`, ...), emitted as `thumbnailCrops` on the source image's entry rather than as extra entries (the website gallery would show duplicates). Positions are hand-measured fractions of the image; auto-placing from RA/Dec was rejected because the exported JPGs have no WCS. AstroPlanner applies the crop as a Cloudinary transform on the thumbnail URL only.
+
+**`WEBSITE_GALLERY`** (Cell 1): ordered allow list of imageIds shown on IslandSkiesWeb (one grid, no tabs) → `sortOrder` = position; everything else uploaded stays in `images.json` for AstroPlanner with `sortOrder: null`. Unknown IDs are an error.
+
+**`NO_UPLOAD`** (Cell 1): images in Exports dropped right after discovery — never processed, uploaded or listed (not on the site and not wanted by AstroPlanner). Already-uploaded copies stay on Cloudinary until deleted there.
 
 **`UPLOAD_TO_CLOUDINARY`** (Cell 1): gates Cloudinary upload and constellation context chart generation — set `False` to just regenerate local files without touching Cloudinary.
 

@@ -74,13 +74,13 @@ A JSON array of objects, one per image.
 | `filename` | string | yes | Local output filename, `<id>.jpg`. Not needed to build a Cloudinary URL (use `cloudinaryId` instead) — informational. |
 | `width` | number | yes | Image width in pixels, as processed (post EXIF-transpose, pre any Cloudinary transformation). |
 | `height` | number | yes | Image height in pixels, as processed. |
-| `sortOrder` | number \| null | no | Manual gallery pin order (ascending; lower sorts first). `null` for images with no pinned position — those should sort after all pinned images, by whatever secondary order the consumer chooses. |
-| `thumbnailCrops` | object[] | yes | Square regions of this image that other objects (or this image's own object) use as their AstroPlanner thumbnail — e.g. the `ngc7000` image carries a crop for `ic5070` (Pelican). Each item: `objectId` (the object that gets the thumbnail), `x`/`y` (crop center as fractions 0–1 of the image width/height), `size` (square side as a fraction of image width). Usually `[]`. Set in the notebook's `THUMBNAIL_CROPS` (Cell 6), which validates that the square fits inside the frame. The website ignores it. |
+| `sortOrder` | number \| null | no | Position on the IslandSkiesWeb gallery (ascending), from the notebook's `WEBSITE_GALLERY` list (Cell 1). `null` = not shown on the website; the image is in the feed only for AstroPlanner. |
+| `thumbnailCrops` | object[] | yes | Square regions of this image that other objects (or this image's own object) use as their AstroPlanner thumbnail — e.g. the `ngc7000` image carries a crop for `ic5070` (Pelican). Each item: `objectId` (the object that gets the thumbnail), `x`/`y` (crop center as fractions 0–1 of the image width/height), `size` (square side as a fraction of image width). Usually `[]`. Set in the notebook's `THUMBNAIL_CROPS` (Cell 1), which validates that the square fits inside the frame. The website ignores it. |
 | `contextChart` | string \| null | no | Cloudinary public ID of a dark-themed constellation finder chart for this object (`island-skies-astro/charts/<objectId>-context`), only ever set for `category = "dso"` entries where a chart was generated. `null` otherwise. |
 
-Some images are entirely excluded from the manifest (an `EXCLUDE` set in the
-notebook, e.g. duplicate/inferior takes of the same object) — their absence
-is intentional, not a data gap.
+Some images are entirely excluded from the manifest (the notebook's `NO_UPLOAD`
+set in Cell 1, e.g. duplicate/inferior takes of the same object) — they are
+never processed or uploaded, and their absence is intentional, not a data gap.
 
 ## Image file details (context, not part of the JSON wire format)
 
@@ -107,8 +107,8 @@ is intentional, not a data gap.
 
 ## What consumers do with it (context only — not dictated)
 
-- IslandSkiesWeb: gallery UI, filtered/sorted by `category` and
-  `sortOrder`, using `cloudinaryId` to build responsive image URLs via
+- IslandSkiesWeb: single gallery grid of the images with a
+  `sortOrder`, in that order, using `cloudinaryId` to build responsive image URLs via
   Cloudinary transformations.
 - AstroPlanner: fetches this feed for object thumbnails, using `cloudinaryId`
   to build the image URL and `objectId` to join back to `dso.json` for the
