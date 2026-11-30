@@ -46,7 +46,8 @@ Generates `mobile/dso.json` from OpenNGC + SIMBAD fallback + astropy constellati
 - Lookup order: OpenNGC → MANUAL_DATA → SIMBAD → not found
   - MANUAL_DATA is checked **before** SIMBAD so a partial SIMBAD result never overrides intentional manual data
 - Missing constellations are filled automatically from RA/Dec using `astropy.coordinates.get_constellation` (IAU boundaries)
-- `MANUAL_DATA` currently has entries for: `leotriplet`, `rhocomplex`
+- `MANUAL_DATA` currently has entries for: `barn3ic348`, `ic59ic63`, `whalehockey`, `m106ngc4217`, `m81m82`, `leotriplet`, `markarian`, `rhoophiuchi` (mostly combined/non-standard objectIds)
+- SIMBAD queries go to the Harvard mirror (`simbad.harvard.edu`) while CDS Strasbourg is down
 - `lists` (replaced `recommended`): which app filter button(s) the object shows under — `"photography"` and/or `"spectroscopy"`, never empty. Objects not worth shooting are deleted from Cell 1, not kept with an empty list. DSOs never go on the Variables list (transforms use Landolt fields, not clusters).
 - `recommended` was removed from `dso.json` entirely; the app's `DsoResponse` must drop it (required field) before this feed is pushed.
 - astropy's `get_constellation` misspells Ophiuchus/Chamaeleon/Crux/Piscis Austrinus — `ASTROPY_CONSTELLATION_FIXES` (Cell 3) corrects them.
@@ -60,7 +61,7 @@ Generates `mobile/dso.json` from OpenNGC + SIMBAD fallback + astropy constellati
 Generates `mobile/spectroscopy.json` (stars only, app type `SPECTROSCOPY_STAR`) for SA-100 slitless spectroscopy. See `specs/spectroscopy_json_spec.md`.
 
 - Cell 1 `stars`: `simbadId`, `displayName`, curated `subType` (O–M, Carbon, Be, Wolf-Rayet), optional `calibrationStar` / `spectralFeatures`.
-- One batched SIMBAD query (sp_type, V, B); `MANUAL_DATA` (Cell 4) overrides SIMBAD.
+- One SIMBAD query per star (sp_type, V, B) against the Harvard mirror — the batched `query_objects` upload times out (504) there; `MANUAL_DATA` (Cell 4) overrides SIMBAD.
 - objectId collisions with `dso.json`/`vs.json` are a hard error; SIMBAD sp_type vs. subType mismatch is a warning only (η Cas, SIMBAD F9V, is intentionally grouped as G).
 - Cell 6c shows subType × season coverage. Known gaps: no spring O star, no spring/autumn Wolf-Rayet.
 - Spectroscopy DSOs are NOT here — they're `dso.json` rows with `"spectroscopy"` in `lists`.
@@ -69,11 +70,25 @@ Generates `mobile/spectroscopy.json` (stars only, app type `SPECTROSCOPY_STAR`) 
 
 ---
 
+## vs_catalog.ipynb
+
+Generates `mobile/vs.json` (variable stars + AAVSO standard fields) and the offline comparison-star cache `mobile/comp_stars/<objectId>.json` (see `specs/comp_stars_json_spec.md`).
+
+- Cell 1 `stars`: `displayName`, `type` (`"variable"` or `"standard_field"`), optional `objectId` override (e.g. to avoid colliding with a dso.json Messier ID) and optional `ra`/`dec` (override a resolved position, or substitute when nothing resolves — e.g. a new supernova).
+- AAVSO's own VSX API (www.aavso.org) is Cloudflare-blocked since ~2026-09. Variable lookup order: VizieR VSX mirror (CfA first, then CDS — CDS is slow) → `api.aavso.org` stars-search (live, but no period/epoch) → Cell 1 `ra`/`dec`. When VizieR is unreachable, period/epoch fall back to the previous `vs.json`.
+- Standard fields come from the hard-coded `STANDARD_FIELDS` seed table (Cell 5, copied from a 2019 Wayback snapshot of AAVSO's `api.std_fields`).
+- `variableEpochType` (MIN/MAX) is derived from VSX type prefix (`EPOCH_TYPE_BY_VARTYPE_PREFIX`) or `EPOCH_TYPE_OVERRIDES`; types in `NON_PERIODIC_VARTYPE_PREFIXES` (SN, UG) have period/epoch dropped and aren't required to have them.
+- Cells 8–9: DSS finder chart (NASA SkyView) + AAVSO VSP comparison stars + equipment FOV overlay for `chart_test`. Cell 9b writes the comp-star cache for every row (std fields use VSP `special="std_field"`, capped to the 30 brightest), consumed offline by `field_check.ipynb` and by the app.
+
+**Workflow:** Edit Cell 1 → Run all cells → Commit `mobile/vs.json` and `mobile/comp_stars/`
+
+---
+
 ## image_processing_web.ipynb
 
 Auto-discovers images, resizes/re-compresses them, generates `web/images.json`, and uploads both images and the manifest to Cloudinary. This is the sole image pipeline — `image_processing.ipynb` (the old mobile-only GitHub Pages pipeline, `mobile/*.webp` + `mobile/images.json`) has been retired; AstroPlanner now fetches images and `images.json` from Cloudinary, same as IslandSkiesWeb.
 
-**Exports root:** `/Users/jwatts/Documents/astrophotography/Exports/`
+**Exports root:** `Path.home() / "Documents/astrophotography/Exports"`
 
 Folder structure → objectId/category mapping:
 - `Exports/DSO/<FolderName>/` → objectId = folder name lowercased, category `"dso"`
