@@ -175,5 +175,7 @@
   "dso/ic1848": "7e28728d264cca8d991c0caf94e7a292",
   "dso/heartandsoul": "8de2fd9874d229221d454fec15eca56e",
   "chartgen/ic1848": "e73186edf7178cbf20406dcdafd68a74",
-  "charts/ic1848-context": "e217af300b3085c0b1ff6620b120649f"
+  "charts/ic1848-context": "e217af300b3085c0b1ff6620b120649f",
+  "chartgen/heartandsoul": "2b576bb104d7ffbcb18195dd181761a0",
+  "charts/heartandsoul-context": "015aec4f9039776488735b980593ce52"
 }
