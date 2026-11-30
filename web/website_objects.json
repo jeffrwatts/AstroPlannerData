@@ -1,0 +1,20 @@
+[
+  {
+    "displayName":"Heart and Soul Nebulae (IC 1805, IC 1848)",
+    "objectId":"heartandsoul",
+    "ra":2.6989,
+    "dec":60.93,
+    "type":"nebula",
+    "subType":"Emission Nebula",
+    "constellation":"Cassiopeia"
+  },
+  {
+    "displayName":"Bode's and Cigar Galaxies",
+    "objectId":"m81m82",
+    "ra":9.9330533,
+    "dec":69.3292,
+    "type":"galaxy",
+    "subType":"Galaxy Group",
+    "constellation":"Ursa Major"
+  }
+]
