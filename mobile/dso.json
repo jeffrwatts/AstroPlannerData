@@ -6,13 +6,7 @@
     "dec":-39.9784167,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Centaurus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":2.0,
-    "angularSizeMinor":2.0,
-    "magnitude":null
+    "constellation":"Centaurus"
   },
   {
     "displayName":"LBN 420 ('Comet of Dust')",
@@ -21,13 +15,7 @@
     "dec":42.7,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Lacerta",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Lacerta"
   },
   {
     "displayName":"Barnard 3, IC 348 and LBN 749",
@@ -36,13 +24,7 @@
     "dec":32.1586,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Perseus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":86.0,
-    "angularSizeMinor":58.0,
-    "magnitude":null
+    "constellation":"Perseus"
   },
   {
     "displayName":"Ghosts of Cass (IC59, IC63)",
@@ -51,13 +33,7 @@
     "dec":60.9278,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":40.0,
-    "angularSizeMinor":30.0,
-    "magnitude":null
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"The Hydra Cluster (Abell 1060)",
@@ -66,13 +42,7 @@
     "dec":-27.5177777778,
     "type":"galaxy",
     "subType":"Cluster of Galaxies",
-    "constellation":"Hydra",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Hydra"
   },
   {
     "displayName":"Whale (NGC 4631) & Hockey Stick (NGC 4656)",
@@ -81,13 +51,7 @@
     "dec":32.349,
     "type":"galaxy",
     "subType":"Galaxy Group",
-    "constellation":"Canes Venatici",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":86.0,
-    "angularSizeMinor":58.0,
-    "magnitude":null
+    "constellation":"Canes Venatici"
   },
   {
     "displayName":"NGC 7331 (with SN 2026aaiv)",
@@ -96,13 +60,7 @@
     "dec":34.4155278,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Pegasus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":9.27,
-    "angularSizeMinor":3.76,
-    "magnitude":9.41
+    "constellation":"Pegasus"
   },
   {
     "displayName":"NGC 3166\/3169 Group",
@@ -111,13 +69,7 @@
     "dec":3.4247222,
     "type":"galaxy",
     "subType":"Lenticular Galaxy",
-    "constellation":"Sextans",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":4.5,
-    "angularSizeMinor":2.84,
-    "magnitude":10.62
+    "constellation":"Sextans"
   },
   {
     "displayName":"NGC 5363\/5364 Group",
@@ -126,13 +78,7 @@
     "dec":5.2547778,
     "type":"galaxy",
     "subType":"Lenticular Galaxy",
-    "constellation":"Virgo",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":4.17,
-    "angularSizeMinor":2.75,
-    "magnitude":10.21
+    "constellation":"Virgo"
   },
   {
     "displayName":"Needle Galaxy",
@@ -141,13 +87,7 @@
     "dec":25.9876667,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Coma Berenices",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":16.75,
-    "angularSizeMinor":2.89,
-    "magnitude":10.86
+    "constellation":"Coma Berenices"
   },
   {
     "displayName":"NGC 5101",
@@ -156,13 +96,7 @@
     "dec":-27.4305278,
     "type":"galaxy",
     "subType":"Lenticular Galaxy",
-    "constellation":"Hydra",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":5.9,
-    "angularSizeMinor":5.52,
-    "magnitude":10.46
+    "constellation":"Hydra"
   },
   {
     "displayName":"Omega Centauri",
@@ -171,13 +105,7 @@
     "dec":-47.4768611,
     "type":"cluster",
     "subType":"Globular Cluster",
-    "constellation":"Centaurus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":27.0,
-    "angularSizeMinor":null,
-    "magnitude":5.33
+    "constellation":"Centaurus"
   },
   {
     "displayName":"Corona Australis Molecular Cloud",
@@ -186,13 +114,7 @@
     "dec":-36.8913056,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Corona Australis",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":9.0,
-    "angularSizeMinor":7.0,
-    "magnitude":null
+    "constellation":"Corona Australis"
   },
   {
     "displayName":"Western Veil Nebula",
@@ -201,13 +123,7 @@
     "dec":30.5951389,
     "type":"nebula",
     "subType":"Supernova Remnant",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":210.0,
-    "angularSizeMinor":160.0,
-    "magnitude":7.0
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Eastern Veil Nebula",
@@ -216,13 +132,7 @@
     "dec":31.74275,
     "type":"nebula",
     "subType":"Supernova Remnant",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":60.0,
-    "angularSizeMinor":8.0,
-    "magnitude":7.0
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Pickering Triangle",
@@ -231,13 +141,7 @@
     "dec":32.0258889,
     "type":"nebula",
     "subType":"Supernova Remnant",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":7.0,
-    "angularSizeMinor":3.0,
-    "magnitude":null
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Rosette Nebula",
@@ -246,13 +150,7 @@
     "dec":5.0491667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Monoceros",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":80.0,
-    "angularSizeMinor":50.0,
-    "magnitude":null
+    "constellation":"Monoceros"
   },
   {
     "displayName":"Helix Nebula",
@@ -261,13 +159,7 @@
     "dec":-20.8373333,
     "type":"nebula",
     "subType":"Planetary Nebula",
-    "constellation":"Aquarius",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":16.33,
-    "angularSizeMinor":null,
-    "magnitude":7.3
+    "constellation":"Aquarius"
   },
   {
     "displayName":"Horsehead Nebula",
@@ -276,13 +168,7 @@
     "dec":-2.4537778,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Orion",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":90.0,
-    "angularSizeMinor":30.0,
-    "magnitude":11.0
+    "constellation":"Orion"
   },
   {
     "displayName":"Crescent Nebula",
@@ -291,13 +177,7 @@
     "dec":38.3549444,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":20.0,
-    "angularSizeMinor":10.0,
-    "magnitude":7.44
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Cocoon Nebula",
@@ -306,13 +186,7 @@
     "dec":47.2669167,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.0,
-    "angularSizeMinor":10.0,
-    "magnitude":7.2
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Running Man Nebula",
@@ -321,13 +195,7 @@
     "dec":-4.8443333,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Orion",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.2,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Orion"
   },
   {
     "displayName":"California Nebula",
@@ -336,13 +204,7 @@
     "dec":36.3674722,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Perseus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":160.0,
-    "angularSizeMinor":40.0,
-    "magnitude":5.0
+    "constellation":"Perseus"
   },
   {
     "displayName":"Christmas Tree Cluster & Cone Nebula",
@@ -351,13 +213,7 @@
     "dec":9.8954722,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Monoceros",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":11.4,
-    "angularSizeMinor":null,
-    "magnitude":3.9
+    "constellation":"Monoceros"
   },
   {
     "displayName":"Tadpoles Nebula",
@@ -366,13 +222,7 @@
     "dec":33.3666667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Auriga",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":40.0,
-    "angularSizeMinor":30.0,
-    "magnitude":null
+    "constellation":"Auriga"
   },
   {
     "displayName":"Flaming Star Nebula",
@@ -381,13 +231,7 @@
     "dec":34.3561667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Auriga",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":50.0,
-    "angularSizeMinor":30.0,
-    "magnitude":10.0
+    "constellation":"Auriga"
   },
   {
     "displayName":"Pacman Nebula",
@@ -396,13 +240,7 @@
     "dec":56.6218889,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":35.0,
-    "angularSizeMinor":30.0,
-    "magnitude":null
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Wizard Nebula",
@@ -411,13 +249,7 @@
     "dec":58.1324167,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":25.0,
-    "angularSizeMinor":20.0,
-    "magnitude":7.2
+    "constellation":"Cepheus"
   },
   {
     "displayName":"North America Nebula",
@@ -426,13 +258,7 @@
     "dec":44.5287778,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":120.0,
-    "angularSizeMinor":30.0,
-    "magnitude":4.0
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Thor's Helmet",
@@ -441,13 +267,7 @@
     "dec":-13.2271944,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Canis Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.0,
-    "angularSizeMinor":5.0,
-    "magnitude":null
+    "constellation":"Canis Major"
   },
   {
     "displayName":"Heart Nebula",
@@ -456,13 +276,7 @@
     "dec":61.4568889,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":60.0,
-    "angularSizeMinor":60.0,
-    "magnitude":6.5
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Fish Head Nebula (in Heart)",
@@ -471,13 +285,7 @@
     "dec":62.0193611,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.0,
-    "angularSizeMinor":10.0,
-    "magnitude":null
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Soul Nebula",
@@ -486,13 +294,7 @@
     "dec":60.4024722,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":40.0,
-    "angularSizeMinor":10.0,
-    "magnitude":6.5
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Lower's Nebula",
@@ -501,13 +303,7 @@
     "dec":15.675,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Orion",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Orion"
   },
   {
     "displayName":"Sh2-112",
@@ -516,13 +312,7 @@
     "dec":45.6333333333,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cygnus"
   },
   {
     "displayName":"NGC 6823 (Sh2-86)",
@@ -531,13 +321,7 @@
     "dec":23.2999444,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Vulpecula",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":6.0,
-    "angularSizeMinor":null,
-    "magnitude":7.1
+    "constellation":"Vulpecula"
   },
   {
     "displayName":"Tulip Nebula",
@@ -546,13 +330,7 @@
     "dec":35.2766666667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Question Mark Nebula",
@@ -561,13 +339,7 @@
     "dec":67.1616389,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":20.0,
-    "angularSizeMinor":4.0,
-    "magnitude":null
+    "constellation":"Cepheus"
   },
   {
     "displayName":"Lobster Claw Nebula",
@@ -576,13 +348,7 @@
     "dec":60.0335833333,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Cave Nebula (Caldwell9)",
@@ -591,13 +357,7 @@
     "dec":62.6359158569,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cepheus"
   },
   {
     "displayName":"Lion Nebula",
@@ -606,13 +366,7 @@
     "dec":56.0791213738,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cepheus"
   },
   {
     "displayName":"Seagull Nebula",
@@ -621,13 +375,7 @@
     "dec":-10.4710556,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Monoceros",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":20.0,
-    "angularSizeMinor":20.0,
-    "magnitude":null
+    "constellation":"Monoceros"
   },
   {
     "displayName":"Jellyfish Nebula",
@@ -636,13 +384,7 @@
     "dec":22.5316667,
     "type":"nebula",
     "subType":"Supernova Remnant",
-    "constellation":"Gemini",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":50.0,
-    "angularSizeMinor":40.0,
-    "magnitude":12.0
+    "constellation":"Gemini"
   },
   {
     "displayName":"VDB 106",
@@ -651,13 +393,7 @@
     "dec":-23.4471708303,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Ophiuchus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Ophiuchus"
   },
   {
     "displayName":"Dolphin Head Nebula",
@@ -666,13 +402,7 @@
     "dec":-23.9283398111,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Canis Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Canis Major"
   },
   {
     "displayName":"Bubble Nebula",
@@ -681,13 +411,7 @@
     "dec":61.2123611,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":15.0,
-    "angularSizeMinor":8.0,
-    "magnitude":11.0
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Pelican Nebula",
@@ -696,13 +420,7 @@
     "dec":44.4015,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":60.0,
-    "angularSizeMinor":50.0,
-    "magnitude":8.0
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Sadr Region \/ Crescent area (IC 1318)",
@@ -711,13 +429,7 @@
     "dec":40.2566944,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":2.23
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Elephant Trunk Nebula",
@@ -726,13 +438,7 @@
     "dec":57.4890556,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":14.0,
-    "angularSizeMinor":4.0,
-    "magnitude":null
+    "constellation":"Cepheus"
   },
   {
     "displayName":"WR 134",
@@ -741,13 +447,7 @@
     "dec":36.1764085232,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Witch Head Nebula",
@@ -756,13 +456,7 @@
     "dec":-7.2656389,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Eridanus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Eridanus"
   },
   {
     "displayName":"Iris Nebula",
@@ -771,13 +465,7 @@
     "dec":68.1695556,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.0,
-    "angularSizeMinor":8.0,
-    "magnitude":7.2
+    "constellation":"Cepheus"
   },
   {
     "displayName":"Embryo Nebula",
@@ -786,13 +474,7 @@
     "dec":31.37,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Perseus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":19.5,
-    "angularSizeMinor":null,
-    "magnitude":10.9
+    "constellation":"Perseus"
   },
   {
     "displayName":"Skull and Crossbones Nebula",
@@ -801,13 +483,7 @@
     "dec":-26.4433333,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Puppis",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":4.2,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Puppis"
   },
   {
     "displayName":"Monkey Head Nebula",
@@ -816,13 +492,7 @@
     "dec":20.6595833,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Orion",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":40.0,
-    "angularSizeMinor":30.0,
-    "magnitude":null
+    "constellation":"Orion"
   },
   {
     "displayName":"Sh2-223",
@@ -831,13 +501,7 @@
     "dec":42.2,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Auriga",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Auriga"
   },
   {
     "displayName":"Sh2-224",
@@ -846,13 +510,7 @@
     "dec":42.9666666667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Auriga",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Auriga"
   },
   {
     "displayName":"Medusa Nebula",
@@ -861,13 +519,7 @@
     "dec":13.2468298764,
     "type":"nebula",
     "subType":"Planetary Nebula",
-    "constellation":"Gemini",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Gemini"
   },
   {
     "displayName":"Shrimp Nebula",
@@ -876,13 +528,7 @@
     "dec":58.4139793016,
     "type":"nebula",
     "subType":"Planetary Nebula",
-    "constellation":"Cassiopeia",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cassiopeia"
   },
   {
     "displayName":"Spaghetti Nebula",
@@ -891,13 +537,7 @@
     "dec":28.0833333333,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Taurus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Taurus"
   },
   {
     "displayName":"Fireworks Galaxy",
@@ -906,29 +546,7 @@
     "dec":60.1539167,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Cygnus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":11.4,
-    "angularSizeMinor":10.84,
-    "magnitude":9.05
-  },
-  {
-    "displayName":"Ghost of Jupiter",
-    "objectId":"ngc3242",
-    "ra":10.4128,
-    "dec":-18.6422222,
-    "type":"nebula",
-    "subType":"Planetary Nebula",
-    "constellation":"Hydra",
-    "lists":[
-      "photography",
-      "spectroscopy"
-    ],
-    "angularSizeMajor":0.42,
-    "angularSizeMinor":null,
-    "magnitude":7.7
+    "constellation":"Cygnus"
   },
   {
     "displayName":"Great Barred Spiral Galaxy",
@@ -937,13 +555,7 @@
     "dec":-36.1403889,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Fornax",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":12.02,
-    "angularSizeMinor":6.14,
-    "magnitude":10.1
+    "constellation":"Fornax"
   },
   {
     "displayName":"Carina Nebula",
@@ -952,13 +564,7 @@
     "dec":-59.8666944,
     "type":"nebula",
     "subType":"HII Ionized region",
-    "constellation":"Carina",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":120.0,
-    "angularSizeMinor":120.0,
-    "magnitude":3.0
+    "constellation":"Carina"
   },
   {
     "displayName":"Snake Nebula",
@@ -967,13 +573,7 @@
     "dec":-23.695,
     "type":"nebula",
     "subType":"Dark Nebula",
-    "constellation":"Ophiuchus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Ophiuchus"
   },
   {
     "displayName":"Rho Ophiuchi Complex",
@@ -982,13 +582,7 @@
     "dec":-23.45,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Ophiuchus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":270.0,
-    "angularSizeMinor":270.0,
-    "magnitude":null
+    "constellation":"Ophiuchus"
   },
   {
     "displayName":"Seahorse Nebula",
@@ -997,13 +591,7 @@
     "dec":60.1833333333,
     "type":"nebula",
     "subType":"Dark Nebula",
-    "constellation":"Cepheus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Cepheus"
   },
   {
     "displayName":"Crab Nebula",
@@ -1012,13 +600,7 @@
     "dec":22.0144722,
     "type":"nebula",
     "subType":"Supernova Remnant",
-    "constellation":"Taurus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":8.0,
-    "angularSizeMinor":4.0,
-    "magnitude":8.4
+    "constellation":"Taurus"
   },
   {
     "displayName":"M3",
@@ -1027,13 +609,7 @@
     "dec":28.3754444,
     "type":"cluster",
     "subType":"Globular Cluster",
-    "constellation":"Canes Venatici",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":16.2,
-    "angularSizeMinor":null,
-    "magnitude":6.39
+    "constellation":"Canes Venatici"
   },
   {
     "displayName":"Lagoon Nebula",
@@ -1042,13 +618,7 @@
     "dec":-24.3801667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Sagittarius",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":45.0,
-    "angularSizeMinor":30.0,
-    "magnitude":5.8
+    "constellation":"Sagittarius"
   },
   {
     "displayName":"Hercules Cluster",
@@ -1057,13 +627,7 @@
     "dec":36.4613056,
     "type":"cluster",
     "subType":"Globular Cluster",
-    "constellation":"Hercules",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":16.5,
-    "angularSizeMinor":null,
-    "magnitude":5.8
+    "constellation":"Hercules"
   },
   {
     "displayName":"Eagle Nebula",
@@ -1072,13 +636,7 @@
     "dec":-13.8072222,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Serpens Cauda",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":120.0,
-    "angularSizeMinor":25.0,
-    "magnitude":6.0
+    "constellation":"Serpens Cauda"
   },
   {
     "displayName":"Omega Nebula",
@@ -1087,13 +645,7 @@
     "dec":-16.1715278,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Sagittarius",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":12.6,
-    "angularSizeMinor":null,
-    "magnitude":7.0
+    "constellation":"Sagittarius"
   },
   {
     "displayName":"Trifid Nebula",
@@ -1102,13 +654,7 @@
     "dec":-22.9718889,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Sagittarius",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":28.0,
-    "angularSizeMinor":28.0,
-    "magnitude":8.5
+    "constellation":"Sagittarius"
   },
   {
     "displayName":"Dumbbell Nebula",
@@ -1117,13 +663,7 @@
     "dec":22.7210278,
     "type":"nebula",
     "subType":"Planetary Nebula",
-    "constellation":"Vulpecula",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":6.7,
-    "angularSizeMinor":null,
-    "magnitude":7.4
+    "constellation":"Vulpecula"
   },
   {
     "displayName":"Andromeda Galaxy",
@@ -1132,13 +672,7 @@
     "dec":41.2690556,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Andromeda",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":177.83,
-    "angularSizeMinor":69.66,
-    "magnitude":3.44
+    "constellation":"Andromeda"
   },
   {
     "displayName":"Triangulum Galaxy",
@@ -1147,13 +681,7 @@
     "dec":30.6602222,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Triangulum",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":62.09,
-    "angularSizeMinor":36.73,
-    "magnitude":5.79
+    "constellation":"Triangulum"
   },
   {
     "displayName":"Orion Nebula",
@@ -1162,28 +690,16 @@
     "dec":-5.3896667,
     "type":"nebula",
     "subType":"Emission Nebula",
-    "constellation":"Orion",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":90.0,
-    "angularSizeMinor":60.0,
-    "magnitude":4.0
+    "constellation":"Orion"
   },
   {
     "displayName":"Pleiades",
     "objectId":"m45",
-    "ra":3.7733889,
-    "dec":24.1138888889,
+    "ra":3.7772222,
+    "dec":24.1780555556,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Taurus",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":null,
-    "angularSizeMinor":null,
-    "magnitude":null
+    "constellation":"Taurus"
   },
   {
     "displayName":"Whirlpool Galaxy",
@@ -1192,13 +708,7 @@
     "dec":47.1951667,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Canes Venatici",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":13.71,
-    "angularSizeMinor":11.67,
-    "magnitude":8.36
+    "constellation":"Canes Venatici"
   },
   {
     "displayName":"Ring Nebula",
@@ -1207,14 +717,7 @@
     "dec":33.0285833,
     "type":"nebula",
     "subType":"Planetary Nebula",
-    "constellation":"Lyra",
-    "lists":[
-      "photography",
-      "spectroscopy"
-    ],
-    "angularSizeMajor":1.27,
-    "angularSizeMinor":null,
-    "magnitude":8.8
+    "constellation":"Lyra"
   },
   {
     "displayName":"Sunflower Galaxy",
@@ -1223,13 +726,7 @@
     "dec":42.0292778,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Canes Venatici",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":11.83,
-    "angularSizeMinor":7.16,
-    "magnitude":8.61
+    "constellation":"Canes Venatici"
   },
   {
     "displayName":"Black Eye Galaxy",
@@ -1238,13 +735,7 @@
     "dec":21.6829722,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Coma Berenices",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.52,
-    "angularSizeMinor":5.33,
-    "magnitude":8.52
+    "constellation":"Coma Berenices"
   },
   {
     "displayName":"Leo Triplet (M65, M66, Hamburger)",
@@ -1253,13 +744,7 @@
     "dec":13.28,
     "type":"galaxy",
     "subType":"Galaxy Group",
-    "constellation":"Leo",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":48.0,
-    "angularSizeMinor":30.0,
-    "magnitude":null
+    "constellation":"Leo"
   },
   {
     "displayName":"Hamburger Galaxy",
@@ -1268,13 +753,7 @@
     "dec":13.5896944,
     "type":"galaxy",
     "subType":"Barred Spiral Galaxy",
-    "constellation":"Leo",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":11.04,
-    "angularSizeMinor":3.44,
-    "magnitude":9.45
+    "constellation":"Leo"
   },
   {
     "displayName":"Caspar Ghost (M78)",
@@ -1283,13 +762,7 @@
     "dec":0.0793056,
     "type":"nebula",
     "subType":"Reflection Nebula",
-    "constellation":"Orion",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":4.5,
-    "angularSizeMinor":null,
-    "magnitude":8.0
+    "constellation":"Orion"
   },
   {
     "displayName":"Bode's Galaxy",
@@ -1298,13 +771,7 @@
     "dec":69.0653056,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Ursa Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":21.63,
-    "angularSizeMinor":11.25,
-    "magnitude":6.92
+    "constellation":"Ursa Major"
   },
   {
     "displayName":"Cigar Galaxy",
@@ -1313,13 +780,7 @@
     "dec":69.6793889,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Ursa Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":10.99,
-    "angularSizeMinor":5.11,
-    "magnitude":8.3
+    "constellation":"Ursa Major"
   },
   {
     "displayName":"Bode's and Cigar Galaxies",
@@ -1328,13 +789,7 @@
     "dec":69.3292,
     "type":"galaxy",
     "subType":"Galaxy Group",
-    "constellation":"Ursa Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":52.0,
-    "angularSizeMinor":35.0,
-    "magnitude":null
+    "constellation":"Ursa Major"
   },
   {
     "displayName":"Southern Pinwheel Galaxy",
@@ -1343,13 +798,7 @@
     "dec":-29.8654167,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Hydra",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":13.61,
-    "angularSizeMinor":13.21,
-    "magnitude":7.21
+    "constellation":"Hydra"
   },
   {
     "displayName":"Markarian's Chain (M84, M86, etc..)",
@@ -1358,13 +807,7 @@
     "dec":12.9367,
     "type":"galaxy",
     "subType":"Galaxy Group",
-    "constellation":"Virgo",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":90.0,
-    "angularSizeMinor":30.0,
-    "magnitude":null
+    "constellation":"Virgo"
   },
   {
     "displayName":"M88",
@@ -1373,13 +816,7 @@
     "dec":14.4203889,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Coma Berenices",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":8.65,
-    "angularSizeMinor":4.38,
-    "magnitude":10.33
+    "constellation":"Coma Berenices"
   },
   {
     "displayName":"M94",
@@ -1388,13 +825,7 @@
     "dec":41.1204444,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Canes Venatici",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":7.74,
-    "angularSizeMinor":6.68,
-    "magnitude":8.24
+    "constellation":"Canes Venatici"
   },
   {
     "displayName":"Owl Nebula",
@@ -1403,13 +834,7 @@
     "dec":55.0190278,
     "type":"nebula",
     "subType":"Planetary Nebula",
-    "constellation":"Ursa Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":3.58,
-    "angularSizeMinor":null,
-    "magnitude":9.9
+    "constellation":"Ursa Major"
   },
   {
     "displayName":"Pinwheel Galaxy",
@@ -1418,13 +843,7 @@
     "dec":54.3489444,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Ursa Major",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":23.99,
-    "angularSizeMinor":23.07,
-    "magnitude":7.9
+    "constellation":"Ursa Major"
   },
   {
     "displayName":"Sombrero Galaxy",
@@ -1433,13 +852,7 @@
     "dec":-11.6230556,
     "type":"galaxy",
     "subType":"Spiral Galaxy",
-    "constellation":"Virgo",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":8.45,
-    "angularSizeMinor":4.91,
-    "magnitude":8.59
+    "constellation":"Virgo"
   },
   {
     "displayName":"M106 with NGC 4217",
@@ -1448,72 +861,6 @@
     "dec":47.1939,
     "type":"galaxy",
     "subType":"Galaxy Group",
-    "constellation":"Canes Venatici",
-    "lists":[
-      "photography"
-    ],
-    "angularSizeMajor":86.0,
-    "angularSizeMinor":58.0,
-    "magnitude":null
-  },
-  {
-    "displayName":"Blue Snowball Nebula",
-    "objectId":"ngc7662",
-    "ra":23.4316389,
-    "dec":42.5349444,
-    "type":"nebula",
-    "subType":"Planetary Nebula",
-    "constellation":"Andromeda",
-    "lists":[
-      "spectroscopy"
-    ],
-    "angularSizeMajor":0.28,
-    "angularSizeMinor":null,
-    "magnitude":8.3
-  },
-  {
-    "displayName":"Eskimo Nebula",
-    "objectId":"ngc2392",
-    "ra":7.4863222,
-    "dec":20.9118333,
-    "type":"nebula",
-    "subType":"Planetary Nebula",
-    "constellation":"Gemini",
-    "lists":[
-      "spectroscopy"
-    ],
-    "angularSizeMajor":0.86,
-    "angularSizeMinor":null,
-    "magnitude":9.61
-  },
-  {
-    "displayName":"Cat's Eye Nebula",
-    "objectId":"ngc6543",
-    "ra":17.9759417,
-    "dec":66.6331944,
-    "type":"nebula",
-    "subType":"Planetary Nebula",
-    "constellation":"Draco",
-    "lists":[
-      "spectroscopy"
-    ],
-    "angularSizeMajor":0.9,
-    "angularSizeMinor":null,
-    "magnitude":9.01
-  },
-  {
-    "displayName":"Saturn Nebula",
-    "objectId":"ngc7009",
-    "ra":21.0696639,
-    "dec":-11.36325,
-    "type":"nebula",
-    "subType":"Planetary Nebula",
-    "constellation":"Aquarius",
-    "lists":[
-      "spectroscopy"
-    ],
-    "angularSizeMajor":0.7,
-    "angularSizeMinor":0.52,
-    "magnitude":8.0
+    "constellation":"Canes Venatici"
   }
 ]

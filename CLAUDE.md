@@ -37,19 +37,17 @@ Generates `mobile/dso.json` from OpenNGC + SIMBAD fallback + astropy constellati
 **Cell editing guide:**
 | Cell | Purpose | Edit frequency |
 |------|---------|----------------|
-| Cell 1 (`objects` list) | Add new objects here — objectId, displayName, lists | Every time a new object is added |
-| Cell 4 (`SUBTYPE_OVERRIDES`) | Fix misclassified subTypes from data sources | Occasionally |
-| Cell 5b (`MANUAL_DATA`) | Last-resort data for objects that can't be resolved | Rarely |
+| Cell 1 (`objects` list) | The only input: objectId, displayName, plus optional `ra`/`dec`/`subType` overrides | Every time an object is added or corrected |
 
 **Key design decisions:**
 - RA is stored in decimal hours (degrees ÷ 15) to match the app's `DsoResponse` model
-- Lookup order: OpenNGC → MANUAL_DATA → SIMBAD → not found
-  - MANUAL_DATA is checked **before** SIMBAD so a partial SIMBAD result never overrides intentional manual data
-- Missing constellations are filled automatically from RA/Dec using `astropy.coordinates.get_constellation` (IAU boundaries)
-- `MANUAL_DATA` currently has entries for: `barn3ic348`, `ic59ic63`, `whalehockey`, `m106ngc4217`, `m81m82`, `leotriplet`, `markarian`, `rhoophiuchi` (mostly combined/non-standard objectIds)
-- SIMBAD queries go to the Harvard mirror (`simbad.harvard.edu`) while CDS Strasbourg is down
-- `lists` (replaced `recommended`): which app filter button(s) the object shows under — `"photography"` and/or `"spectroscopy"`, never empty. Objects not worth shooting are deleted from Cell 1, not kept with an empty list. DSOs never go on the Variables list (transforms use Landolt fields, not clusters).
-- `recommended` was removed from `dso.json` entirely; the app's `DsoResponse` must drop it (required field) before this feed is pushed.
+- Cell 1 overrides always win over online sources. `ra` (decimal hours, same unit as the output) + `dec` must be set together — used for combined-FOV framings like `m81m82`, `leotriplet`, `markarian`. `subType` fixes a misclassification or supplies the type for an ID no catalog resolves. (This replaced the old `SUBTYPE_OVERRIDES` and `MANUAL_DATA` cells.)
+- Online lookup (OpenNGC → SIMBAD) runs only for what Cell 1 leaves out; it's skipped entirely when ra, dec and subType are all given.
+- Constellation comes from OpenNGC, or from `astropy.coordinates.get_constellation` (IAU boundaries) when Cell 1 sets the coordinates or OpenNGC has none.
+- Output fields: displayName, objectId, ra, dec, type, subType, constellation. `magnitude` and `angularSizeMajor/Minor` were dropped (inconsistent and not useful); they're optional in the app's `DsoResponse`, so the app is unaffected.
+- SIMBAD: `connect_simbad()` (same helper in `spectroscopy_catalog`) tries `SIMBAD_SERVERS` in order — Harvard → IDIA (South Africa) → CDS — and uses the first whose TAP capabilities endpoint answers a plain HTTP probe. CDS has been degraded since a 2026-11 cybersecurity incident (status: https://simbad.u-strasbg.fr/). The probe skips a hung mirror in ~20s; mirrors (IDIA especially) also drop connections intermittently, so setup and each query retry (`simbad_query()`). astroquery only accepts CDS/Harvard as `server`, so the helper appends other mirrors to `simbad.conf.servers_list`.
+- Every DSO is a photography target; objects not worth shooting are deleted from Cell 1. Spectroscopy targets are stars only (`spectroscopy_catalog`), and DSOs never go on the Variables list (transforms use Landolt fields, not clusters).
+- `lists` (and before it `recommended`) was removed from `dso.json`. The app's `DsoResponse` declares `lists` as a required field and derives `inPhotography`/`inSpectroscopy` from it (`CelestialObjectRepository.kt`), so the app must drop it (DSOs → photography only) **before** a `lists`-free `dso.json` is pushed.
 - astropy's `get_constellation` misspells Ophiuchus/Chamaeleon/Crux/Piscis Austrinus — `ASTROPY_CONSTELLATION_FIXES` (Cell 3) corrects them.
 
 **Workflow:** Edit Cell 1 → Run all cells → Commit `mobile/dso.json`
@@ -61,10 +59,10 @@ Generates `mobile/dso.json` from OpenNGC + SIMBAD fallback + astropy constellati
 Generates `mobile/spectroscopy.json` (stars only, app type `SPECTROSCOPY_STAR`) for SA-100 slitless spectroscopy. See `specs/spectroscopy_json_spec.md`.
 
 - Cell 1 `stars`: `simbadId`, `displayName`, curated `subType` (O–M, Carbon, Be, Wolf-Rayet), optional `calibrationStar` / `spectralFeatures`.
-- One SIMBAD query per star (sp_type, V, B) against the Harvard mirror — the batched `query_objects` upload times out (504) there; `MANUAL_DATA` (Cell 4) overrides SIMBAD.
+- One SIMBAD query per star (sp_type, V, B) via `connect_simbad()` (see dso_catalog) — the batched `query_objects` upload timed out (504) on the Harvard mirror; `MANUAL_DATA` (Cell 4) overrides SIMBAD.
 - objectId collisions with `dso.json`/`vs.json` are a hard error; SIMBAD sp_type vs. subType mismatch is a warning only (η Cas, SIMBAD F9V, is intentionally grouped as G).
 - Cell 6c shows subType × season coverage. Known gaps: no spring O star, no spring/autumn Wolf-Rayet.
-- Spectroscopy DSOs are NOT here — they're `dso.json` rows with `"spectroscopy"` in `lists`.
+- Stars only — there are no spectroscopy DSOs (dso.json is photography-only).
 
 **Workflow:** Edit Cell 1 → Run all cells → Commit `mobile/spectroscopy.json`
 
