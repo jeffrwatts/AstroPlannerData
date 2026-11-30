@@ -47,6 +47,7 @@ A JSON array of objects, one per image.
     "width": 6173,
     "height": 4145,
     "sortOrder": 12,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1318-context"
   }
 ]
@@ -74,6 +75,7 @@ A JSON array of objects, one per image.
 | `width` | number | yes | Image width in pixels, as processed (post EXIF-transpose, pre any Cloudinary transformation). |
 | `height` | number | yes | Image height in pixels, as processed. |
 | `sortOrder` | number \| null | no | Manual gallery pin order (ascending; lower sorts first). `null` for images with no pinned position — those should sort after all pinned images, by whatever secondary order the consumer chooses. |
+| `thumbnailCrops` | object[] | yes | Square regions of this image that other objects (or this image's own object) use as their AstroPlanner thumbnail — e.g. the `ngc7000` image carries a crop for `ic5070` (Pelican). Each item: `objectId` (the object that gets the thumbnail), `x`/`y` (crop center as fractions 0–1 of the image width/height), `size` (square side as a fraction of image width). Usually `[]`. Set in the notebook's `THUMBNAIL_CROPS` (Cell 6), which validates that the square fits inside the frame. The website ignores it. |
 | `contextChart` | string \| null | no | Cloudinary public ID of a dark-themed constellation finder chart for this object (`island-skies-astro/charts/<objectId>-context`), only ever set for `category = "dso"` entries where a chart was generated. `null` otherwise. |
 
 Some images are entirely excluded from the manifest (an `EXCLUDE` set in the
@@ -83,7 +85,7 @@ is intentional, not a data gap.
 ## Image file details (context, not part of the JSON wire format)
 
 - Source images live outside this repo, under
-  `/Users/jwatts/Documents/astrophotography/Exports/`, and are **not**
+  `~/Documents/astrophotography/Exports/`, and are **not**
   committed.
 - Folder → `objectId`/`category` discovery covers `Exports/DSO/`,
   `Exports/Planet/`, `Exports/Comet/`, `Exports/Lunar/`, `Exports/Solar/`
@@ -110,7 +112,12 @@ is intentional, not a data gap.
   Cloudinary transformations.
 - AstroPlanner: fetches this feed for object thumbnails, using `cloudinaryId`
   to build the image URL and `objectId` to join back to `dso.json` for the
-  rest of an object's catalog data.
+  rest of an object's catalog data. One image per object: its own full image
+  first, else its own region image, else a `thumbnailCrops` entry on a shared
+  image. For a crop, the thumbnail URL gets a Cloudinary crop before the
+  resize (`c_crop,g_xy_center,x_<x>,y_<y>,w_<size>,ar_1:1/w_400,...`); the
+  full image stays the whole frame. A crop naming the image's own object
+  reframes that object's thumbnail.
 
 ## Notes for future spec organization
 

@@ -92,6 +92,8 @@ Folder structure → objectId/category mapping:
 - `Exports/DSO/<FolderName>/` → objectId = folder name lowercased, category `"dso"`
 - `Exports/Planet/`, `Exports/Comet/`, `Exports/Lunar/`, `Exports/Solar/` → category `"solar-system"`
 
+**`THUMBNAIL_CROPS`** (Cell 6): lets an object use a square region of a shared image as its AstroPlanner thumbnail (Pelican from the NGC 7000 frame, M81/M82 from `m81m82`, ...), emitted as `thumbnailCrops` on the source image's entry rather than as extra entries (the website gallery would show duplicates). Positions are hand-measured fractions of the image; auto-placing from RA/Dec was rejected because the exported JPGs have no WCS. AstroPlanner applies the crop as a Cloudinary transform on the thumbnail URL only.
+
 **`UPLOAD_TO_CLOUDINARY`** (Cell 1): gates Cloudinary upload and constellation context chart generation — set `False` to just regenerate local files without touching Cloudinary.
 
 **Workflow:** Add images to Exports → Run all cells → uploads happen inline (content-hashed, skips unchanged files) → commit `web/images.json` for reference.

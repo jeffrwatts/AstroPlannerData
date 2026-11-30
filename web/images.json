@@ -18,6 +18,7 @@
     "width": 6173,
     "height": 4145,
     "sortOrder": 18,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1318-context"
   },
   {
@@ -39,6 +40,7 @@
     "width": 6157,
     "height": 4047,
     "sortOrder": 8,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1396-context"
   },
   {
@@ -60,6 +62,7 @@
     "width": 4000,
     "height": 4000,
     "sortOrder": 7,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1396-context"
   },
   {
@@ -81,6 +84,7 @@
     "width": 4144,
     "height": 2822,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1805-context"
   },
   {
@@ -102,6 +106,14 @@
     "width": 6177,
     "height": 4157,
     "sortOrder": 11,
+    "thumbnailCrops": [
+      {
+        "objectId": "ngc896",
+        "x": 0.64,
+        "y": 0.75,
+        "size": 0.15
+      }
+    ],
     "contextChart": "island-skies-astro/charts/ic1805-context"
   },
   {
@@ -123,6 +135,7 @@
     "width": 4139,
     "height": 3000,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1848-context"
   },
   {
@@ -144,6 +157,7 @@
     "width": 4144,
     "height": 2822,
     "sortOrder": 15,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic410-context"
   },
   {
@@ -165,6 +179,7 @@
     "width": 4100,
     "height": 2775,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic434-context"
   },
   {
@@ -186,6 +201,7 @@
     "width": 6238,
     "height": 4167,
     "sortOrder": 1,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic443-context"
   },
   {
@@ -207,6 +223,7 @@
     "width": 4136,
     "height": 2811,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic5146-context"
   },
   {
@@ -228,6 +245,7 @@
     "width": 4113,
     "height": 2737,
     "sortOrder": 10,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic59ic63-context"
   },
   {
@@ -249,6 +267,7 @@
     "width": 4129,
     "height": 2811,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m101-context"
   },
   {
@@ -270,6 +289,7 @@
     "width": 4138,
     "height": 2820,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m13-context"
   },
   {
@@ -291,6 +311,7 @@
     "width": 3100,
     "height": 3100,
     "sortOrder": 3,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m16-context"
   },
   {
@@ -312,6 +333,7 @@
     "width": 4084,
     "height": 2762,
     "sortOrder": 4,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m16-context"
   },
   {
@@ -333,6 +355,7 @@
     "width": 4133,
     "height": 2800,
     "sortOrder": 5,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m17-context"
   },
   {
@@ -354,6 +377,7 @@
     "width": 4132,
     "height": 2797,
     "sortOrder": 6,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m20-context"
   },
   {
@@ -375,6 +399,7 @@
     "width": 4126,
     "height": 2814,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m27-context"
   },
   {
@@ -396,6 +421,7 @@
     "width": 4134,
     "height": 2818,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m3-context"
   },
   {
@@ -417,6 +443,7 @@
     "width": 6242,
     "height": 4173,
     "sortOrder": 28,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m31-context"
   },
   {
@@ -438,6 +465,7 @@
     "width": 4130,
     "height": 2800,
     "sortOrder": 23,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m42-context"
   },
   {
@@ -459,6 +487,7 @@
     "width": 6223,
     "height": 4148,
     "sortOrder": 22,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m42-context"
   },
   {
@@ -471,8 +500,8 @@
     "altText": "M 45 - Pleiades",
     "objectName": "Pleiades",
     "catalogId": "M 45",
-    "ra": 3.7733889,
-    "dec": 24.1138888889,
+    "ra": 3.7772221999999998,
+    "dec": 24.1780555556,
     "constellation": "Taurus",
     "objectType": "nebula",
     "objectSubType": "Reflection Nebula",
@@ -480,6 +509,7 @@
     "width": 4415,
     "height": 2948,
     "sortOrder": 21,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m45-context"
   },
   {
@@ -501,6 +531,7 @@
     "width": 4144,
     "height": 2822,
     "sortOrder": 16,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m51-context"
   },
   {
@@ -522,6 +553,7 @@
     "width": 4129,
     "height": 2820,
     "sortOrder": 20,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m8-context"
   },
   {
@@ -543,6 +575,20 @@
     "width": 4137,
     "height": 2815,
     "sortOrder": null,
+    "thumbnailCrops": [
+      {
+        "objectId": "m81",
+        "x": 0.79,
+        "y": 0.49,
+        "size": 0.38
+      },
+      {
+        "objectId": "m82",
+        "x": 0.1,
+        "y": 0.52,
+        "size": 0.2
+      }
+    ],
     "contextChart": "island-skies-astro/charts/m81m82-context"
   },
   {
@@ -564,6 +610,7 @@
     "width": 4125,
     "height": 2814,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m83-context"
   },
   {
@@ -585,6 +632,7 @@
     "width": 4050,
     "height": 2750,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m97-context"
   },
   {
@@ -606,6 +654,7 @@
     "width": 6232,
     "height": 4144,
     "sortOrder": 19,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc1499-context"
   },
   {
@@ -627,6 +676,7 @@
     "width": 4161,
     "height": 2826,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc1977-context"
   },
   {
@@ -648,6 +698,7 @@
     "width": 5061,
     "height": 3379,
     "sortOrder": 29,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2237-context"
   },
   {
@@ -669,6 +720,7 @@
     "width": 3373,
     "height": 2200,
     "sortOrder": 12,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2264-context"
   },
   {
@@ -690,6 +742,7 @@
     "width": 4102,
     "height": 2794,
     "sortOrder": 14,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2359-context"
   },
   {
@@ -711,6 +764,7 @@
     "width": 3840,
     "height": 2564,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2467-context"
   },
   {
@@ -732,6 +786,7 @@
     "width": 4135,
     "height": 2817,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc281-context"
   },
   {
@@ -753,6 +808,7 @@
     "width": 2089,
     "height": 3745,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc3372-context"
   },
   {
@@ -774,6 +830,7 @@
     "width": 4130,
     "height": 2788,
     "sortOrder": 24,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc4565-context"
   },
   {
@@ -795,6 +852,7 @@
     "width": 4131,
     "height": 2816,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6888-context"
   },
   {
@@ -816,6 +874,7 @@
     "width": 3931,
     "height": 2483,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6960-context"
   },
   {
@@ -837,6 +896,7 @@
     "width": 4106,
     "height": 2768,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6979-context"
   },
   {
@@ -858,6 +918,7 @@
     "width": 4129,
     "height": 2814,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6992-context"
   },
   {
@@ -879,6 +940,7 @@
     "width": 4135,
     "height": 2811,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7000-context"
   },
   {
@@ -900,6 +962,20 @@
     "width": 6094,
     "height": 3933,
     "sortOrder": 17,
+    "thumbnailCrops": [
+      {
+        "objectId": "ngc7000",
+        "x": 0.37,
+        "y": 0.5,
+        "size": 0.4
+      },
+      {
+        "objectId": "ic5070",
+        "x": 0.75,
+        "y": 0.45,
+        "size": 0.35
+      }
+    ],
     "contextChart": "island-skies-astro/charts/ngc7000-context"
   },
   {
@@ -921,6 +997,7 @@
     "width": 3750,
     "height": 2700,
     "sortOrder": 9,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7023-context"
   },
   {
@@ -942,6 +1019,7 @@
     "width": 3862,
     "height": 2688,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7293-context"
   },
   {
@@ -963,6 +1041,7 @@
     "width": 3902,
     "height": 2654,
     "sortOrder": 26,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7331-context"
   },
   {
@@ -984,6 +1063,7 @@
     "width": 4131,
     "height": 2813,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7380-context"
   },
   {
@@ -1005,6 +1085,7 @@
     "width": 4090,
     "height": 2746,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7635-context"
   },
   {
@@ -1026,6 +1107,7 @@
     "width": 3710,
     "height": 2538,
     "sortOrder": 31,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/barnard72-context"
   },
   {
@@ -1047,6 +1129,7 @@
     "width": 7300,
     "height": 5500,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1068,6 +1151,14 @@
     "width": 4126,
     "height": 2810,
     "sortOrder": 27,
+    "thumbnailCrops": [
+      {
+        "objectId": "ngc3628",
+        "x": 0.12,
+        "y": 0.69,
+        "size": 0.24
+      }
+    ],
     "contextChart": "island-skies-astro/charts/leotriplet-context"
   },
   {
@@ -1089,6 +1180,7 @@
     "width": 6500,
     "height": 5500,
     "sortOrder": 30,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/markarian-context"
   },
   {
@@ -1110,6 +1202,7 @@
     "width": 6194,
     "height": 4107,
     "sortOrder": 2,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/rhoophiuchi-context"
   },
   {
@@ -1131,6 +1224,7 @@
     "width": 6240,
     "height": 4160,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1152,6 +1246,7 @@
     "width": 6240,
     "height": 4160,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1173,6 +1268,7 @@
     "width": 4142,
     "height": 2817,
     "sortOrder": 25,
+    "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/whalehockey-context"
   },
   {
@@ -1194,6 +1290,7 @@
     "width": 900,
     "height": 643,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1215,6 +1312,7 @@
     "width": 900,
     "height": 643,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1236,6 +1334,7 @@
     "width": 1024,
     "height": 768,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1257,6 +1356,7 @@
     "width": 900,
     "height": 900,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1278,6 +1378,7 @@
     "width": 1256,
     "height": 706,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1299,6 +1400,7 @@
     "width": 900,
     "height": 643,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1320,6 +1422,7 @@
     "width": 900,
     "height": 643,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1341,6 +1444,7 @@
     "width": 600,
     "height": 429,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1362,6 +1466,7 @@
     "width": 600,
     "height": 429,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1383,6 +1488,7 @@
     "width": 4608,
     "height": 2888,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1404,6 +1510,7 @@
     "width": 3040,
     "height": 2750,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1425,6 +1532,7 @@
     "width": 3800,
     "height": 2070,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1446,6 +1554,7 @@
     "width": 1858,
     "height": 1051,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1467,6 +1576,7 @@
     "width": 3800,
     "height": 2080,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1488,6 +1598,7 @@
     "width": 520,
     "height": 565,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   },
   {
@@ -1509,6 +1620,7 @@
     "width": 3586,
     "height": 2493,
     "sortOrder": null,
+    "thumbnailCrops": [],
     "contextChart": null
   }
 ]
