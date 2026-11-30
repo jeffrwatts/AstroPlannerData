@@ -178,7 +178,7 @@
     "filename": "ic434.jpg",
     "width": 3300,
     "height": 1860,
-    "sortOrder": null,
+    "sortOrder": 16,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic434-context"
   },
@@ -442,7 +442,7 @@
     "filename": "m31.jpg",
     "width": 6242,
     "height": 4173,
-    "sortOrder": 33,
+    "sortOrder": 34,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m31-context"
   },
@@ -464,7 +464,7 @@
     "filename": "m42.jpg",
     "width": 4130,
     "height": 2800,
-    "sortOrder": 27,
+    "sortOrder": 28,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m42-context"
   },
@@ -486,7 +486,7 @@
     "filename": "m42-2.jpg",
     "width": 6223,
     "height": 4148,
-    "sortOrder": 26,
+    "sortOrder": 27,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m42-context"
   },
@@ -508,7 +508,7 @@
     "filename": "m45.jpg",
     "width": 4415,
     "height": 2948,
-    "sortOrder": 24,
+    "sortOrder": 25,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m45-context"
   },
@@ -552,7 +552,7 @@
     "filename": "m8.jpg",
     "width": 4129,
     "height": 2820,
-    "sortOrder": 23,
+    "sortOrder": 24,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m8-context"
   },
@@ -609,7 +609,7 @@
     "filename": "m83.jpg",
     "width": 4125,
     "height": 2814,
-    "sortOrder": 30,
+    "sortOrder": 31,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m83-context"
   },
@@ -653,7 +653,7 @@
     "filename": "ngc1499.jpg",
     "width": 6232,
     "height": 4144,
-    "sortOrder": 22,
+    "sortOrder": 23,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc1499-context"
   },
@@ -697,7 +697,7 @@
     "filename": "ngc2237.jpg",
     "width": 5061,
     "height": 3379,
-    "sortOrder": 34,
+    "sortOrder": 35,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2237-context"
   },
@@ -719,7 +719,7 @@
     "filename": "ngc2264.jpg",
     "width": 3373,
     "height": 2200,
-    "sortOrder": 16,
+    "sortOrder": 22,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2264-context"
   },
@@ -851,7 +851,7 @@
     "filename": "ngc6888.jpg",
     "width": 4131,
     "height": 2816,
-    "sortOrder": 32,
+    "sortOrder": 33,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6888-context"
   },
@@ -873,7 +873,7 @@
     "filename": "ngc6960.jpg",
     "width": 3931,
     "height": 2483,
-    "sortOrder": 31,
+    "sortOrder": 32,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6960-context"
   },
@@ -1040,7 +1040,7 @@
     "filename": "ngc7331.jpg",
     "width": 3902,
     "height": 2654,
-    "sortOrder": 37,
+    "sortOrder": 38,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7331-context"
   },
@@ -1084,7 +1084,7 @@
     "filename": "ngc7635-hoo.jpg",
     "width": 4090,
     "height": 2746,
-    "sortOrder": 29,
+    "sortOrder": 30,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7635-context"
   },
@@ -1106,7 +1106,7 @@
     "filename": "barnard72.jpg",
     "width": 3710,
     "height": 2538,
-    "sortOrder": 36,
+    "sortOrder": 37,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/barnard72-context"
   },
@@ -1150,7 +1150,7 @@
     "filename": "leotriplet.jpg",
     "width": 4126,
     "height": 2810,
-    "sortOrder": 25,
+    "sortOrder": 26,
     "thumbnailCrops": [
       {
         "objectId": "ngc3628",
@@ -1179,7 +1179,7 @@
     "filename": "markarian.jpg",
     "width": 6500,
     "height": 5500,
-    "sortOrder": 35,
+    "sortOrder": 36,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/markarian-context"
   },
@@ -1619,7 +1619,7 @@
     "filename": "c2025a6lemon.jpg",
     "width": 3586,
     "height": 2493,
-    "sortOrder": 28,
+    "sortOrder": 29,
     "thumbnailCrops": [],
     "contextChart": null
   }
