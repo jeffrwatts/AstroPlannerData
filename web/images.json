@@ -17,7 +17,7 @@
     "filename": "ic1318.jpg",
     "width": 6173,
     "height": 4145,
-    "sortOrder": 7,
+    "sortOrder": 37,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1318-context"
   },
@@ -61,7 +61,7 @@
     "filename": "ic1396-trunk.jpg",
     "width": 4000,
     "height": 4000,
-    "sortOrder": 12,
+    "sortOrder": 13,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic1396-context"
   },
@@ -105,7 +105,7 @@
     "filename": "ic1805.jpg",
     "width": 6177,
     "height": 4157,
-    "sortOrder": 15,
+    "sortOrder": 16,
     "thumbnailCrops": [
       {
         "objectId": "ngc896",
@@ -139,6 +139,28 @@
     "contextChart": "island-skies-astro/charts/ic1848-context"
   },
   {
+    "id": "ic2118",
+    "title": "Witch Head Nebula",
+    "category": "dso",
+    "objectId": "ic2118",
+    "region": null,
+    "cloudinaryId": "island-skies-astro/dso/ic2118",
+    "altText": "IC 2118 - Witch Head Nebula",
+    "objectName": "Witch Head Nebula",
+    "catalogId": "IC 2118",
+    "ra": 5.0820667,
+    "dec": -7.2656389,
+    "constellation": "Eridanus",
+    "objectType": "nebula",
+    "objectSubType": "Reflection Nebula",
+    "filename": "ic2118.jpg",
+    "width": 6229,
+    "height": 4153,
+    "sortOrder": 7,
+    "thumbnailCrops": [],
+    "contextChart": "island-skies-astro/charts/ic2118-context"
+  },
+  {
     "id": "ic410-tadpoles",
     "title": "Tadpoles Nebula",
     "category": "dso",
@@ -156,7 +178,7 @@
     "filename": "ic410-tadpoles.jpg",
     "width": 4144,
     "height": 2822,
-    "sortOrder": 19,
+    "sortOrder": 20,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic410-context"
   },
@@ -178,7 +200,7 @@
     "filename": "ic434.jpg",
     "width": 3300,
     "height": 1860,
-    "sortOrder": 16,
+    "sortOrder": 17,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ic434-context"
   },
@@ -266,7 +288,7 @@
     "filename": "m101.jpg",
     "width": 4129,
     "height": 2811,
-    "sortOrder": 18,
+    "sortOrder": 19,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m101-context"
   },
@@ -442,7 +464,7 @@
     "filename": "m31.jpg",
     "width": 6242,
     "height": 4173,
-    "sortOrder": 34,
+    "sortOrder": 35,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m31-context"
   },
@@ -464,7 +486,7 @@
     "filename": "m42.jpg",
     "width": 4130,
     "height": 2800,
-    "sortOrder": 28,
+    "sortOrder": 29,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m42-context"
   },
@@ -486,7 +508,7 @@
     "filename": "m42-2.jpg",
     "width": 6223,
     "height": 4148,
-    "sortOrder": 27,
+    "sortOrder": 28,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m42-context"
   },
@@ -500,15 +522,15 @@
     "altText": "M 45 - Pleiades",
     "objectName": "Pleiades",
     "catalogId": "M 45",
-    "ra": 3.7772221999999998,
-    "dec": 24.1780555556,
+    "ra": 3.7733889,
+    "dec": 24.1138888889,
     "constellation": "Taurus",
     "objectType": "nebula",
     "objectSubType": "Reflection Nebula",
     "filename": "m45.jpg",
     "width": 4415,
     "height": 2948,
-    "sortOrder": 25,
+    "sortOrder": 26,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m45-context"
   },
@@ -552,7 +574,7 @@
     "filename": "m8.jpg",
     "width": 4129,
     "height": 2820,
-    "sortOrder": 24,
+    "sortOrder": 25,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m8-context"
   },
@@ -609,7 +631,7 @@
     "filename": "m83.jpg",
     "width": 4125,
     "height": 2814,
-    "sortOrder": 31,
+    "sortOrder": 32,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/m83-context"
   },
@@ -636,6 +658,28 @@
     "contextChart": "island-skies-astro/charts/m97-context"
   },
   {
+    "id": "ngc1333",
+    "title": "Embryo Nebula",
+    "category": "dso",
+    "objectId": "ngc1333",
+    "region": null,
+    "cloudinaryId": "island-skies-astro/dso/ngc1333",
+    "altText": "NGC 1333 - Embryo Nebula",
+    "objectName": "Embryo Nebula",
+    "catalogId": "NGC 1333",
+    "ra": 3.482,
+    "dec": 31.37,
+    "constellation": "Perseus",
+    "objectType": "nebula",
+    "objectSubType": "Reflection Nebula",
+    "filename": "ngc1333.jpg",
+    "width": 4126,
+    "height": 2775,
+    "sortOrder": 12,
+    "thumbnailCrops": [],
+    "contextChart": "island-skies-astro/charts/ngc1333-context"
+  },
+  {
     "id": "ngc1499",
     "title": "California Nebula",
     "category": "dso",
@@ -651,9 +695,9 @@
     "objectType": "nebula",
     "objectSubType": "Emission Nebula",
     "filename": "ngc1499.jpg",
-    "width": 6232,
-    "height": 4144,
-    "sortOrder": 23,
+    "width": 6236,
+    "height": 4168,
+    "sortOrder": 24,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc1499-context"
   },
@@ -697,7 +741,7 @@
     "filename": "ngc2237.jpg",
     "width": 5061,
     "height": 3379,
-    "sortOrder": 35,
+    "sortOrder": 36,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2237-context"
   },
@@ -719,7 +763,7 @@
     "filename": "ngc2264.jpg",
     "width": 3373,
     "height": 2200,
-    "sortOrder": 22,
+    "sortOrder": 23,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2264-context"
   },
@@ -741,7 +785,7 @@
     "filename": "ngc2359.jpg",
     "width": 4102,
     "height": 2794,
-    "sortOrder": 17,
+    "sortOrder": 18,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc2359-context"
   },
@@ -788,6 +832,28 @@
     "sortOrder": null,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc281-context"
+  },
+  {
+    "id": "ngc2903",
+    "title": "NGC 2903",
+    "category": "dso",
+    "objectId": "ngc2903",
+    "region": null,
+    "cloudinaryId": "island-skies-astro/dso/ngc2903",
+    "altText": "NGC 2903",
+    "objectName": "NGC 2903",
+    "catalogId": "NGC 2903",
+    "ra": 9.5361417,
+    "dec": 21.5008333,
+    "constellation": "Leo",
+    "objectType": "galaxy",
+    "objectSubType": "Spiral Galaxy",
+    "filename": "ngc2903.jpg",
+    "width": 3000,
+    "height": 2000,
+    "sortOrder": null,
+    "thumbnailCrops": [],
+    "contextChart": "island-skies-astro/charts/ngc2903-context"
   },
   {
     "id": "ngc3372",
@@ -851,7 +917,7 @@
     "filename": "ngc6888.jpg",
     "width": 4131,
     "height": 2816,
-    "sortOrder": 33,
+    "sortOrder": 34,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6888-context"
   },
@@ -873,7 +939,7 @@
     "filename": "ngc6960.jpg",
     "width": 3931,
     "height": 2483,
-    "sortOrder": 32,
+    "sortOrder": 33,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc6960-context"
   },
@@ -961,7 +1027,7 @@
     "filename": "ngc7000.jpg",
     "width": 6094,
     "height": 3933,
-    "sortOrder": 20,
+    "sortOrder": 21,
     "thumbnailCrops": [
       {
         "objectId": "ngc7000",
@@ -996,7 +1062,7 @@
     "filename": "ngc7023.jpg",
     "width": 3750,
     "height": 2700,
-    "sortOrder": 13,
+    "sortOrder": 14,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7023-context"
   },
@@ -1040,7 +1106,7 @@
     "filename": "ngc7331.jpg",
     "width": 3902,
     "height": 2654,
-    "sortOrder": 38,
+    "sortOrder": 40,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7331-context"
   },
@@ -1084,7 +1150,7 @@
     "filename": "ngc7635-hoo.jpg",
     "width": 4090,
     "height": 2746,
-    "sortOrder": 30,
+    "sortOrder": 31,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/ngc7635-context"
   },
@@ -1106,7 +1172,7 @@
     "filename": "barnard72.jpg",
     "width": 3710,
     "height": 2538,
-    "sortOrder": 37,
+    "sortOrder": 39,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/barnard72-context"
   },
@@ -1150,7 +1216,7 @@
     "filename": "leotriplet.jpg",
     "width": 4126,
     "height": 2810,
-    "sortOrder": 26,
+    "sortOrder": 27,
     "thumbnailCrops": [
       {
         "objectId": "ngc3628",
@@ -1179,7 +1245,7 @@
     "filename": "markarian.jpg",
     "width": 6500,
     "height": 5500,
-    "sortOrder": 36,
+    "sortOrder": 38,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/markarian-context"
   },
@@ -1267,7 +1333,7 @@
     "filename": "whalehockey.jpg",
     "width": 4142,
     "height": 2817,
-    "sortOrder": 14,
+    "sortOrder": 15,
     "thumbnailCrops": [],
     "contextChart": "island-skies-astro/charts/whalehockey-context"
   },
@@ -1443,7 +1509,7 @@
     "filename": "saturn-titan.jpg",
     "width": 600,
     "height": 429,
-    "sortOrder": 21,
+    "sortOrder": 22,
     "thumbnailCrops": [],
     "contextChart": null
   },
@@ -1619,7 +1685,7 @@
     "filename": "c2025a6lemon.jpg",
     "width": 3586,
     "height": 2493,
-    "sortOrder": 29,
+    "sortOrder": 30,
     "thumbnailCrops": [],
     "contextChart": null
   }

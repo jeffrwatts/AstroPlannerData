@@ -90,6 +90,15 @@
     "constellation":"Coma Berenices"
   },
   {
+    "displayName":"NGC 2903",
+    "objectId":"ngc2903",
+    "ra":9.5361417,
+    "dec":21.5008333,
+    "type":"galaxy",
+    "subType":"Spiral Galaxy",
+    "constellation":"Leo"
+  },
+  {
     "displayName":"NGC 5101",
     "objectId":"ngc5101",
     "ra":13.3628444,
@@ -695,8 +704,8 @@
   {
     "displayName":"Pleiades",
     "objectId":"m45",
-    "ra":3.7772222,
-    "dec":24.1780555556,
+    "ra":3.7733889,
+    "dec":24.1138888889,
     "type":"nebula",
     "subType":"Reflection Nebula",
     "constellation":"Taurus"
