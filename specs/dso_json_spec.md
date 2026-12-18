@@ -42,8 +42,8 @@ A JSON array of objects, one per deep-sky object.
 |---|---|---|---|
 | `displayName` | string | yes | Human-readable name shown in the UI (e.g. `"Leo Triplet (M65, M66, Hamburger)"`). |
 | `objectId` | string | yes | Stable lowercase identifier, no spaces/punctuation (e.g. `"ngc869"`, `"leotriplet"`). Natural key — also used to join against `images.json`. |
-| `ra` | number | yes | Right ascension in **decimal hours**, range `[0, 24)`. The app multiplies by 15 to store degrees internally. **Not** decimal degrees. |
-| `dec` | number | yes | Declination in **decimal degrees**, signed, range `[-90, 90]`. |
+| `ra` | number | yes | Right ascension in **decimal hours**, range `[0, 24)`, **J2000 (ICRS)**. **Not** decimal degrees. |
+| `dec` | number | yes | Declination in **decimal degrees**, signed, range `[-90, 90]`, **J2000 (ICRS)**. |
 | `type` | string | yes | Coarse object category, must match AstroPlanner's `ObjectType` enum: `"galaxy"`, `"nebula"`, `"cluster"`, or `"star"`. Always derived from `subType` (see below) — never set independently. |
 | `subType` | string | yes | Finer classification, free text from a fixed vocabulary the notebook maintains (e.g. `"Spiral Galaxy"`, `"Emission Nebula"`, `"Open Cluster"`, `"Galaxy Group"`). `type` is a many-to-one mapping of this field. |
 | `constellation` | string | no | IAU constellation full name (e.g. `"Perseus"`, `"Boötes"`). From OpenNGC, or an RA/Dec → IAU-boundary lookup (`astropy.coordinates.get_constellation`) when OpenNGC has none or the coordinates come from Cell 1. Omit or `null` if unresolvable. |
