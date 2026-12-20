@@ -1,0 +1,8 @@
+{
+  "greatRedSpot": {
+    "systemIILongitudeDegrees": 91.0,
+    "epoch": "2026-06-01",
+    "driftDegreesPerMonth": 1.75,
+    "source": "Sky & Telescope Great Red Spot transit model (JUPOS trend)"
+  }
+}
